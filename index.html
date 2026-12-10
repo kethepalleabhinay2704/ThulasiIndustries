@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Thulasi Industries | Paper Tableware, Hyderabad (Concept Demo)</title>
+<meta name="description" content="Leaf plates, dona, plates, thali plates, bowls and glasses supplied in bulk from Hyderabad.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo">Concept demo prepared for Thulasi Industries. Not a live site.</div>
+<header class="nav">
+  <a class="brand" href="#top"><img src="assets/logo.jpg" alt="Thulasi Industries logo"><span>Thulasi <b>Industries</b></span></a>
+  <nav><a href="#collection">Collection</a><a href="#planner">Event planner</a><a href="#why">Why us</a><a href="#contact">Contact</a>
+  <button class="basket" id="openBasket">Quote <span id="count">0</span></button></nav>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-text">
+    <h1>Tableware for<br>every <em>gathering.</em></h1>
+    <p>Leaf plates, dona, plates, bowls and glasses, supplied in bulk from Hyderabad for caterers, events and food businesses.</p>
+    <div class="cta"><a class="btn gold" href="#collection">Explore the collection</a><a class="btn ghost" href="#planner">Plan an event</a></div>
+  </div>
+  <div class="arches" id="arches">
+    <figure data-d="14"><img src="assets/leaf.jpg" alt="Leaf plates"></figure>
+    <figure data-d="26"><img src="assets/thali.jpg" alt="Thali plates"></figure>
+    <figure data-d="8"><img src="assets/dona.jpg" alt="Dona"></figure>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div><span>Leaf Plate</span><span>Dona</span><span>Plate</span><span>Thali Plate</span><span>Bowl</span><span>Water Glass</span><span>Leaf Plate</span><span>Dona</span><span>Plate</span><span>Thali Plate</span><span>Bowl</span><span>Water Glass</span></div></div>
+
+<section class="show" id="collection">
+  <div class="stick">
+    <div class="frame" id="frame"></div>
+    <div class="info" id="info"></div>
+    <ol class="idx" id="idx" aria-label="Products"></ol>
+  </div>
+</section>
+
+<section class="planner" id="planner">
+  <div class="pl-wrap">
+    <h2>Plan your event</h2>
+    <p class="sub">Tell us the occasion and the guest count. We estimate the quantities, with a small allowance for spares.</p>
+    <div class="seg" id="occ" role="group" aria-label="Occasion"><button data-k="wedding" class="on">Feast or function</button><button data-k="meal">Plated meal</button><button data-k="snack">Snacks and tiffin</button></div>
+    <label class="gl">Guests <output id="gOut">200</output><input id="guests" type="range" min="20" max="2000" step="10" value="200"></label>
+    <div class="res" id="res"></div>
+    <button class="btn gold" id="addAll">Add all to my quote</button>
+    <p class="note">Estimates only. Final quantities are confirmed when we reply.</p>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <h2>Supply you can plan around</h2>
+  <div class="cols">
+    <article><h3>Bulk and custom quantities</h3><p>Order for one function or for a full season. <em class="todo">[Minimum order to be confirmed]</em></p></article>
+    <article><h3>Hyderabad delivery</h3><p>Supplied from Miyapur and Bachupally. <em class="todo">[Delivery areas and timing to be confirmed]</em></p></article>
+    <article><h3>Samples on request</h3><p>See and feel the product before you commit. <em class="todo">[Owner to confirm]</em></p></article>
+    <article><h3>One simple quote</h3><p>Choose products here and send one WhatsApp message. We reply with rates.</p></article>
+  </div>
+</section>
+
+<footer id="contact">
+  <div><h3>Ask for a quote</h3><p>Add products to your quote, or call us directly.</p><a class="btn gold" href="#" id="footWa" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+  <div class="ct"><a href="tel:+917396188377">73961 88377</a><a href="tel:+916302359022">63023 59022</a><a href="mailto:srisrinivasapaperproductspvt@gmail.com">srisrinivasapaperproductspvt@gmail.com</a></div>
+  <address>Plot No: 487, Shop No: 4, Sri Vijaya Bhavani Residency, Road No-1, Kavya Avenue, Sai Anurag Colony, Miyapur / Bachupally, Hyderabad, Telangana 500090<br>GSTIN 36AAMCT7936P1ZA</address>
+  <small class="copy">Concept demo. Product images are cropped from the company's own poster and should be replaced with proper photography. Material and size details are for the owner to confirm.</small>
+</footer>
+
+<aside class="drawer" id="drawer" aria-label="Your quote" hidden>
+  <div class="dh"><h3>Your quote</h3><button id="closeBasket" aria-label="Close">&times;</button></div>
+  <ul id="items"></ul>
+  <p id="empty">Nothing added yet. Choose products from the collection.</p>
+  <a class="btn gold" id="send" href="#" target="_blank" rel="noopener">Send on WhatsApp</a>
+</aside>
+<div class="scrim" id="scrim" hidden></div>
+<script src="script.js"></script>
+</body>
+</html>
